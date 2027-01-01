@@ -1,0 +1,14 @@
+@font-face { font-family: Nunito; src: url(nunito.ttf); font-weight: 200 1000; font-display: swap }
+* { box-sizing: border-box }
+body { margin: 0; background: #0f111f; color: #f5f3fa; font: 500 18px/1.6 Nunito, system-ui, sans-serif }
+main { max-width: 960px; margin: 0 auto; padding: 56px 20px 40px }
+main.text { max-width: 680px }
+h1 { font-size: clamp(40px, 8vw, 64px); font-weight: 900; line-height: 1.05; margin: 0 0 12px; letter-spacing: -.01em }
+h2 { font-size: 24px; font-weight: 900; margin: 40px 0 8px; line-height: 1.25 }
+p, ul { margin: 0 0 14px; max-width: 62ch } ul { padding-left: 22px } li { margin-bottom: 6px }
+a { color: #86a9ff } a:focus-visible { outline: 3px solid #86a9ff; outline-offset: 3px; border-radius: 4px }
+.top { display: flex; gap: 28px; align-items: center; margin-bottom: 44px } .top img { width: 132px; height: 132px; flex: none }
+.top p { font-size: 20px; color: #c3c1d1; margin: 0 }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 0 0 44px } .shots img { width: 100%; height: auto; display: block; border-radius: 22px; border: 2px solid #2b2d42 }
+.soft { color: #aaa7b8 } footer { border-top: 2px solid #24263a; margin-top: 48px; padding-top: 20px; color: #aaa7b8; font-size: 16px }
+@media (max-width: 640px) { .top { flex-direction: column; align-items: flex-start; gap: 18px } .shots { grid-template-columns: repeat(3, 72%); overflow-x: auto; padding-bottom: 8px } }
